@@ -1,0 +1,6 @@
+# TuringLogic Bot Showcase Dependencies
+pyTelegramBotAPI==4.15.0
+python-dotenv==1.0.0
+redis==4.5.4
+python-telegram-bot==20.3
+requests==2.31.0
